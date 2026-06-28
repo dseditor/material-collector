@@ -6,29 +6,38 @@
 
 ---
 
-## 🚀 一句話安裝（跨 agent 環境）
+## 🚀 安裝
 
-skill 資料夾即 repo 根（根目錄就是 `SKILL.md`），所以一行 `git clone` 到對應 agent 的 skills 目錄就裝好：
+### 方式一（推薦）：直接叫你的 agent 裝
 
-**Claude Code — macOS / Linux**
-```bash
-git clone https://github.com/dseditor/material-collector.git ~/.claude/skills/material-collector
+把下面這段話**整段貼給你的 agent**（Claude Code / Codex 等），它會自己判斷該放哪、用 git 裝好：
+
+```text
+請幫我安裝 material-collector 這個 skill：
+用 git clone https://github.com/dseditor/material-collector.git
+放到你目前環境的 skills 目錄
+（Claude Code 用 ~/.claude/skills/material-collector；
+Codex 或其他 agent 放到對應的 skills/ 目錄）。
+clone 完讀一下根目錄的 SKILL.md 確認成功，再告訴我裝在哪。
 ```
 
-**Claude Code — Windows (PowerShell)**
+> 用白話講就是「**請幫我 clone https://github.com/dseditor/material-collector.git 裝成 skill**」。
+> Claude / Codex 環境多半都已有 git，agent 會自行處理路徑與驗證。
+
+### 方式二：自己手動 clone
+
+skill 資料夾即 repo 根（根目錄就是 `SKILL.md`），一行 `git clone` 到對應目錄即可：
+
+```bash
+# Claude Code — macOS / Linux
+git clone https://github.com/dseditor/material-collector.git ~/.claude/skills/material-collector
+```
 ```powershell
+# Claude Code — Windows (PowerShell)
 git clone https://github.com/dseditor/material-collector.git $env:USERPROFILE\.claude\skills\material-collector
 ```
 
-**其他 agent 環境**：clone 到該 agent 的 skills 目錄即可（結構相容，核心是 `SKILL.md`）：
-```bash
-git clone https://github.com/dseditor/material-collector.git <該agent的skills目錄>/material-collector
-```
-
-**更新到最新版**
-```bash
-cd ~/.claude/skills/material-collector && git pull
-```
+**更新到最新版**：`cd` 進該目錄後 `git pull`。
 
 裝好後，對 agent 說「**收集素材**」「**找參考圖**」「**做情緒板**」「**gallery-dl**」即可觸發。
 
