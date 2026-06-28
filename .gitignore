@@ -1,0 +1,26 @@
+# 測試用參考圖 / 個人素材,非 skill 內容
+b2eeee42239ed3107db1719333b129e1.jpg
+*.stackdump
+
+# 下載產出(素材庫不進版控)
+materials/
+**/.archive.sqlite3
+*_contactsheet.png
+*_moodboard.png
+catalog.html
+
+# 執行檔(請依 README 自行下載 nightly)
+bin/
+gallery-dl*.exe
+gallery-dl_macos
+gallery-dl_linux
+
+# OS / 編輯器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc

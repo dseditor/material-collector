@@ -1,0 +1,46 @@
+{
+    "extractor": {
+        "base-directory": "F:/materials/",
+        "archive": "F:/materials/.archive.sqlite3",
+        "sleep-request": 1.5,
+        "retries": 4,
+        "timeout": 30,
+        "skip": true,
+        "filename": "{category}_{id}.{extension}",
+        "directory": ["{category}", "{search_tags}"],
+
+        "flickr": {
+            "directory": ["{category}", "{user[username]}"]
+        },
+        "500px": {
+            "directory": ["{category}", "{user[username]}"]
+        },
+        "artstation": {
+            "directory": ["{category}", "{user[username]}"]
+        },
+        "pinterest": {
+            "directory": ["{category}", "{board[name]}"]
+        },
+        "behance": {
+            "directory": ["{category}", "{user[username]}"]
+        },
+        "dribbble": {
+            "directory": ["{category}", "{user[username]}"]
+        },
+        "tumblr": {
+            "directory": ["{category}", "{blog_name}"]
+        },
+
+        "postprocessors": []
+    },
+
+    "downloader": {
+        "rate": "2M",
+        "part": true
+    },
+
+    "output": {
+        "mode": "auto",
+        "progress": true
+    }
+}
